@@ -1,0 +1,321 @@
+/* Main content */
+
+.block-container {
+    max-width: 1400px;
+    padding-top: 3rem;
+    padding-bottom: 5rem;
+}
+
+/* Typography */
+
+h1, h2, h3 {
+    letter-spacing: -0.025em;
+}
+
+h1 {
+    font-weight: 800;
+}
+
+h2 {
+    margin-top: 2rem;
+}
+
+/* Hero section */
+
+.movie-hero {
+    padding: 65px 48px;
+    border-radius: 20px;
+    border: 1px solid #303039;
+    background: linear-gradient(
+        135deg,
+        #19191F 0%,
+        #0E0E12 55%,
+        #360D13 100%
+    );
+    margin-bottom: 30px;
+}
+
+.hero-eyebrow {
+    color: #E50914;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.hero-title {
+    font-size: clamp(36px, 5vw, 72px);
+    font-weight: 800;
+    line-height: 1.1;
+    color: #F5F5F5;
+    margin-bottom: 20px;
+    text-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.hero-subtitle {
+    color: #F5C518;
+    font-size: 24px;
+    font-weight: 500;
+    margin-bottom: 22px;
+}
+
+.hero-description {
+    color: #D1D1D8;
+    font-size: 18px;
+    line-height: 1.7;
+    max-width: 580px;
+}
+
+/* Metric cards */
+
+[data-testid="stMetric"] {
+    background-color: #19191F;
+    border: 1px solid #303039;
+    border-radius: 14px;
+    padding: 20px;
+}
+
+/* Charts */
+
+[data-testid="stPlotlyChart"] {
+    border: 1px solid #303039;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+/* Expanders */
+
+[data-testid="stExpander"] {
+    border-radius: 12px;
+}
+
+/* Sidebar */
+
+[data-testid="stSidebar"] {
+    border-right: 1px solid #303039;
+}
+
+/* Mobile layout */
+
+@media (max-width: 700px) {
+
+    .movie-hero {
+        padding: 35px 24px;
+    }
+
+    .hero-description {
+        font-size: 16px;
+    }
+}
+/* Sidebar navigation */
+
+[data-testid="stSidebar"] a {
+    display: block;
+    color: #B4B4BF !important;
+    text-decoration: none !important;
+    font-size: 15px;
+    font-weight: 500;
+    padding: 12px 14px;
+    border-radius: 8px;
+    border-left: 3px solid transparent;
+    transition: all 0.2s ease;
+}
+
+[data-testid="stSidebar"] a:hover {
+    color: #F5F5F5 !important;
+    background-color: #25252D;
+    border-left: 3px solid #E50914;
+}
+
+[data-testid="stSidebar"] h2 {
+    color: #F5F5F5;
+    font-weight: 800;
+}
+
+[data-testid="stSidebar"] h3 {
+    color: #F5C518;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+/* Chapter labels */
+
+.chapter-label {
+    font-size: 13px !important;
+    font-weight: 700 !important;
+    letter-spacing: 2.5px !important;
+    text-transform: uppercase !important;
+    margin-top: 25px !important;
+    margin-bottom: 0px !important;
+}
+
+.chapter-commercial {
+    color: #E50914 !important;
+}
+
+.chapter-audience {
+    color: #F5C518 !important;
+}
+
+#introduction,
+#chapter-1,
+#chapter-2,
+#chapter-3,
+#chapter-4,
+#conclusion {
+    scroll-margin-top: 80px;
+}
+
+/* Final conclusion */
+
+.conclusion-panel {
+    padding: 40px;
+    background: linear-gradient(
+        135deg,
+        #19191F 0%,
+        #0E0E12 100%
+    );
+    border: 1px solid #303039;
+    border-radius: 18px;
+    margin-top: 25px;
+}
+
+.conclusion-title {
+    font-size: clamp(28px, 4vw, 48px);
+    font-weight: 800;
+    line-height: 1.2;
+    color: #F5F5F5;
+    margin-bottom: 15px;
+}
+
+.conclusion-description {
+    color: #B4B4BF;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.finding-number {
+    font-size: clamp(28px, 4vw, 48px);
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.finding-label {
+    color: #B4B4BF;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.final-statement {
+    padding: 32px;
+    border-left: 4px solid #F5C518;
+    background-color: #19191F;
+    border-radius: 0 12px 12px 0;
+    margin-top: 30px;
+}
+
+.final-statement-title {
+    font-size: 26px;
+    font-weight: 700;
+    color: #F5C518;
+    margin-bottom: 12px;
+}
+
+#methodology {
+    scroll-margin-top: 80px;
+}
+
+/* Chapter 01 — showdown and transition */
+
+.chapter-question {
+    color: #F5C518;
+    font-size: clamp(20px, 2.4vw, 28px);
+    font-weight: 600;
+    line-height: 1.3;
+    margin: 8px 0 14px 0;
+}
+
+.chapter-sublabel {
+    color: #B4B4BF;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin: 22px 0 10px 0;
+}
+
+.showdown-card {
+    padding: 18px 22px;
+    border: 1px solid #303039;
+    border-radius: 12px;
+    background-color: #19191F;
+}
+
+.showdown-title {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.showdown-stat {
+    color: #B4B4BF;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.showdown-stat b {
+    color: #F5F5F5;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.chapter-transition {
+    padding: 24px 28px;
+    border-left: 4px solid #F5C518;
+    background-color: #19191F;
+    border-radius: 0 12px 12px 0;
+    margin: 36px 0 8px 0;
+    font-size: 19px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+/* Compact editorial layout: artwork only in the two-film choice. */
+.showdown-card {display:flex; align-items:center; gap:14px; padding:12px; min-height:156px;}
+.showdown-poster {width:88px; height:132px; flex:0 0 88px; object-fit:contain; border-radius:5px; background:#0E0E12;}
+.poster-fallback {display:flex; flex-direction:column; justify-content:center; align-items:center; gap:6px; padding:7px; text-align:center; box-sizing:border-box; border:1px solid #44444e;}
+.poster-fallback span {font-size:10px; letter-spacing:2px; color:#F5C518;}
+.poster-fallback strong {font-size:12px; line-height:1.2; overflow-wrap:anywhere;}
+.poster-fallback a {font-size:11px; color:#F5C518;}
+.showdown-details {min-width:0;}
+.showdown-title {font-size:17px; line-height:1.25;}
+.showdown-stat {font-size:13px; line-height:1.5;}
+.chapter-transition {padding:12px 16px;}
+@media (max-width:640px) {.showdown-card {gap:8px;} .showdown-poster {width:68px;height:102px;flex-basis:68px;}}
+
+/* Centered film choice, with a clear selected state. */
+.showdown-card {flex-direction:column; text-align:center; gap:9px; padding:14px 10px; min-height:0; border:2px solid #303039;}
+.showdown-card.is-selected {border-color:#F5C518;}
+.showdown-card .showdown-poster {width:106px; height:159px; flex:0 0 auto; object-fit:contain;}
+.showdown-card .showdown-title {min-height:44px; display:flex; justify-content:center; align-items:center; margin-bottom:4px;}
+.showdown-card .showdown-details {width:100%;}
+@media (max-width:640px) {.showdown-card .showdown-poster {width:84px;height:126px;} .showdown-card .showdown-title {font-size:14px;} }
+
+/* Larger artwork only in the two-film showdown. */
+.showdown-card .showdown-poster {width:clamp(120px, 85%, 180px); height:auto; aspect-ratio:2 / 3; max-height:270px; object-fit:contain;}
+.showdown-card .poster-fallback {height:270px;}
+.showdown-card {gap:7px; padding:14px 10px 12px;}
+@media (max-width:640px) {.showdown-card .showdown-poster {width: min(100%, 150px); height:auto; max-height:225px;} .showdown-card .poster-fallback {height:225px;} }

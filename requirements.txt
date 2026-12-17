@@ -1,0 +1,19 @@
+# The DNA of a Successful Movie - Python dependencies
+#
+# Python 3.12 or 3.13 is recommended.
+# Version ranges (rather than exact pins) let pip choose mutually compatible
+# releases. streamlit >= 1.52 is required for the width="stretch" argument used
+# by the app. Record the resolved versions afterwards with: python -m pip freeze
+
+# Application
+streamlit>=1.52,<2
+plotly>=6.0,<8
+pandas>=2.2,<4
+numpy>=2.0,<3
+scipy>=1.14,<2
+
+# Notebooks
+matplotlib>=3.9,<4
+seaborn>=0.13.2,<0.14
+jupyter>=1.1,<2
+ipykernel>=6.29,<8
